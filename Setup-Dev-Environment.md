@@ -21,3 +21,13 @@ I have tried multiple times to setup with vim but ended up switching back to IDE
 - [ ] docker
 - [ ] k8s kind
 
+Terminal Customize
+
+
+Neovim customize
+ go to https://vim-bootstrap.com/ and choose which languages and download generate.vim file.
+
+LSP Client
+Conquer of Completion (coc.nvim) and LanguageClient-neovim
+
+
